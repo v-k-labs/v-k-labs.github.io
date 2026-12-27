@@ -1,6 +1,6 @@
 ---
-layout: post
-title: About me
+layout: page
+title: Group Member
 subtitle: Why you'd want to go on a date with me
 ---
 
