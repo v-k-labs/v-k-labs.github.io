@@ -20,11 +20,13 @@ author: Vasu Kalangi
 ###############################################
 
 navbar-links:
-  About Me: "aboutme"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-  Author's home: "https://v-k-labs.github.io/"
+  # About Me: "aboutme"
+  Research:
+    - Project1: "https://beautifuljekyll.com"
+    - Project2: "https://www.markdowntutorial.com/"
+  Team: "team"
+  Publications: "publications"
+  Contact: "https://v-k-labs.github.io/"
 
 ################
 # --- Logo --- #
