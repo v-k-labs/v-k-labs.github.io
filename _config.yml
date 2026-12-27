@@ -36,7 +36,7 @@ navbar-links:
 # Remove this parameter if you don't want an image in the navbar
 # avatar: "/assets/img/avatar-icon.png"
 # round-avatar: false
-avatar: "/assets/img/tyne-nanochannel-banner.jpg"
+# avatar: "/assets/img/tyne-nanochannel-banner.jpg"
 # cover-img: "/assets/img/tyne-nanochannel-banner.jpg"
 # By default, the image is cut into a circle. You can disable this behaviour by setting 'round-avatar: false'
 
@@ -44,7 +44,7 @@ avatar: "/assets/img/tyne-nanochannel-banner.jpg"
 # If you want to have an image logo in the top-left corner instead of having the title of the website,
 # then specify the following parameter
 # title-img: "/assets/img/tyne-nanochannel-banner.jpg"
-cover-img: "/assets/img/tyne-nanochannel-banner.jpg"
+thumbnail-img: "/assets/img/tyne-nanochannel-banner.jpg"
 
 #####################################
 # --- Footer social media links --- #
