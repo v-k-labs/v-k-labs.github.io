@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: page
 title: Group Member
 # subtitle: Excerpt from Soulshaping by Jeff Brown
 cover-img: "/assets/img/tyne-nanochannel-banner.jpg"
