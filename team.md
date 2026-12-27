@@ -1,11 +1,11 @@
 ---
 layout: post
-title: Flake it till you make it
-subtitle: Excerpt from Soulshaping by Jeff Brown
-cover-img: /assets/img/path.jpg
-thumbnail-img: /assets/img/thumb.png
-share-img: /assets/img/path.jpg
-tags: [books, test]
+title: Group Member
+# subtitle: Excerpt from Soulshaping by Jeff Brown
+cover-img: "/assets/img/tyne-nanochannel-banner.jpg"
+thumbnail-img: "/assets/img/thumb.png"
+share-img: "/assets/img/path.jpg"
+# tags: [books, test]
 author: Sharon Smith and Barry Simpson
 ---
 
