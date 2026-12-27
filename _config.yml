@@ -44,7 +44,7 @@ avatar: "/assets/img/tyne-nanochannel-banner.jpg"
 # If you want to have an image logo in the top-left corner instead of having the title of the website,
 # then specify the following parameter
 # title-img: "/assets/img/tyne-nanochannel-banner.jpg"
-
+cover-img: "/assets/img/tyne-nanochannel-banner.jpg"
 
 #####################################
 # --- Footer social media links --- #
